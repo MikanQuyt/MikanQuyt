@@ -3,9 +3,7 @@
   
 - 🌱 I’m currently learning C/C++, Rust, and Python.
   
-- 🧠 My core research interests lie in Artificial Intelligence (AI), Deep Learning (DL), and Computer Vision (CV). I spend my time exploring and training deep learning models for practical applications.
-  
-- ⚙️ Career Goals: I am highly motivated to bridge the gap between intelligence and hardware. I am eager to work on projects that combine AI/DL/CV with Embedded Programming, focusing on Edge AI and building smart IoT ecosystems.
+- 🧠 My research interests lie in Deep Learning (DL), and Computer Vision (CV).
   
 ## Tools & Tech
 + Python, C/C++, Rust, HTML, CSS, JavaScript, SQL
