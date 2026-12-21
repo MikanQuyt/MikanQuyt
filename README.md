@@ -27,3 +27,6 @@
 </td>
 </tr>
 </table>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MikanQuyt/MikanQuyt/output/github-snake-orange.svg" alt="Snake Contribution Game" width="100%" />
+</p>
